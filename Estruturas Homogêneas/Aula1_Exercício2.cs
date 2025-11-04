@@ -32,7 +32,7 @@ namespace MyCompiler {
                 for (int j = 0; j < 5; j++){
                     Soma += Notas[j, i];
                 }
-                Console.WriteLine($"Média da Turma na Prova {i + 1}:
+                Console.WriteLine($"Média da Turma na Prova {i + 1}: "); 
                 {((double)Soma/5),2:F2}");
             }
             Console.ReadKey();
